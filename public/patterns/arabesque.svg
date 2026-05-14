@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <pattern id="arabesque" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+      <!-- Geometric star pattern inspired by Islamic art -->
+      <g fill="none" stroke="#c9a96e" stroke-width="0.5" opacity="0.6">
+        <!-- Central 8-pointed star -->
+        <polygon points="60,30 67,53 90,53 72,68 79,91 60,76 41,91 48,68 30,53 53,53" />
+        <!-- Inner octagon -->
+        <polygon points="60,40 66,52 78,52 70,62 74,74 62,68 48,74 52,62 42,52 54,52" />
+        <!-- Corner motifs -->
+        <polygon points="0,0 8,0 8,8 0,8" />
+        <polygon points="112,0 120,0 120,8 112,8" />
+        <polygon points="0,112 8,112 8,120 0,120" />
+        <polygon points="112,112 120,112 120,120 112,120" />
+        <!-- Connecting lines -->
+        <line x1="60" y1="0" x2="60" y2="30" />
+        <line x1="60" y1="90" x2="60" y2="120" />
+        <line x1="0" y1="60" x2="30" y2="60" />
+        <line x1="90" y1="60" x2="120" y2="60" />
+        <!-- Diagonal connectors -->
+        <line x1="0" y1="0" x2="21" y2="21" />
+        <line x1="120" y1="0" x2="99" y2="21" />
+        <line x1="0" y1="120" x2="21" y2="99" />
+        <line x1="120" y1="120" x2="99" y2="99" />
+        <!-- Outer decoration circles -->
+        <circle cx="60" cy="60" r="35" stroke-dasharray="2 4" />
+        <circle cx="60" cy="60" r="20" stroke-dasharray="1 3" />
+      </g>
+    </pattern>
+  </defs>
+  <rect width="120" height="120" fill="url(#arabesque)" />
+</svg>

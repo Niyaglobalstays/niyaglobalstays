@@ -1,0 +1,275 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "riad": "Le Riad",
+    "booking": "Réserver",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "locale": {
+    "fr": "FR",
+    "en": "EN",
+    "es": "ES"
+  },
+  "hero": {
+    "tagline": "Un joyau au cœur de la Médina",
+    "subtitle": "Vivez l'authenticité marocaine dans un palais intemporel au cœur de Marrakech",
+    "cta": "Découvrir le Riad",
+    "book": "Réserver maintenant"
+  },
+  "intro": {
+    "label": "Bienvenue",
+    "title": "Riad Dar Zitoun",
+    "description": "Niché dans les ruelles sinueuses de la médina de Marrakech, Riad Dar Zitoun est un havre de paix alliant l'élégance de l'architecture andalouse à un confort contemporain raffiné. Chaque détail a été pensé pour vous offrir une expérience unique et inoubliable.",
+    "guests": "Voyageurs",
+    "bedrooms": "Chambres",
+    "bathrooms": "Salles de bain",
+    "size": "m²"
+  },
+  "amenities": {
+    "label": "Équipements",
+    "title": "Le luxe à l'état pur",
+    "pool": "Piscine privée",
+    "terrace": "Terrasse panoramique",
+    "hammam": "Hammam traditionnel",
+    "wifi": "WiFi haut débit",
+    "breakfast": "Petit-déjeuner inclus",
+    "concierge": "Service de conciergerie",
+    "kitchen": "Cuisine équipée",
+    "parking": "Transferts aéroport",
+    "ac": "Climatisation",
+    "fireplace": "Cheminée",
+    "garden": "Jardin intérieur",
+    "tv": "Smart TV"
+  },
+  "gallery": {
+    "label": "Galerie",
+    "title": "Un cadre d'exception",
+    "viewAll": "Voir toutes les photos",
+    "close": "Fermer"
+  },
+  "riad": {
+    "label": "Le Riad",
+    "title": "Riad Dar Zitoun",
+    "tagline": "Un sanctuaire au cœur de Marrakech",
+    "about": {
+      "label": "À propos",
+      "title": "L'Essence du Maroc",
+      "description": "Riad Dar Zitoun incarne l'âme de Marrakech. Construit au XVIIIe siècle et méticuleusement restauré, ce palais traditionnel vous plonge dans l'histoire vivante de la médina. Ses murs de zellige multicolores, ses arcs en stuc finement sculptés et ses fontaines murmurantes créent une atmosphère envoûtante que seule la médina peut offrir.\n\nLe riad dispose de cinq chambres somptueuses, chacune décorée avec des pièces artisanales sélectionnées auprès des meilleurs artisans de la région. La cour centrale, ornée d'un jardin de citronniers et d'un bassin carrelé de mosaïques, est le cœur battant de la maison — un espace de sérénité où le temps semble s'arrêter.\n\nAvec une capacité d'accueil de douze personnes, Riad Dar Zitoun se prête idéalement aux séjours en famille, aux escapades entre amis ou aux retraites privées. Notre équipe dédiée est à votre disposition 24h/24 pour rendre votre séjour absolument parfait.",
+      "readMore": "Lire la suite",
+      "readLess": "Réduire"
+    },
+    "specs": {
+      "checkin": "Check-in 15h00",
+      "checkout": "Check-out 11h00",
+      "guests": "Max {count} voyageurs",
+      "bedrooms": "{count} chambres",
+      "bathrooms": "{count} salles de bain",
+      "size": "{size} m²"
+    },
+    "bedrooms": {
+      "label": "Chambres",
+      "title": "Vos espaces de repos",
+      "beds": "Lit(s)",
+      "ensuite": "Salle de bain privative",
+      "shared": "Salle de bain partagée",
+      "list": [
+        {
+          "name": "Suite Sultan",
+          "description": "La chambre maîtresse avec vue sur la cour intérieure. Lit king-size, baignoire sur pieds et terrasse privée.",
+          "beds": "1 lit King-size",
+          "ensuite": true,
+          "size": "45 m²"
+        },
+        {
+          "name": "Chambre Majorelle",
+          "description": "Inspirée du célèbre jardin, cette chambre joue avec les bleus profonds et les ocres dorés.",
+          "beds": "1 lit Queen-size",
+          "ensuite": true,
+          "size": "32 m²"
+        },
+        {
+          "name": "Chambre Sahara",
+          "description": "Les tons sable et terre de la chambre Sahara évoquent les dunes infinies du désert marocain.",
+          "beds": "2 lits simples",
+          "ensuite": true,
+          "size": "28 m²"
+        },
+        {
+          "name": "Chambre Atlas",
+          "description": "Dominant la terrasse panoramique, cette chambre offre une vue imprenable sur les toits de la médina.",
+          "beds": "1 lit Queen-size",
+          "ensuite": true,
+          "size": "30 m²"
+        },
+        {
+          "name": "Chambre Menara",
+          "description": "Chambre cosy et lumineuse donnant sur le jardin intérieur, idéale pour les séjours en solo ou en duo.",
+          "beds": "1 lit double",
+          "ensuite": false,
+          "size": "22 m²"
+        }
+      ]
+    },
+    "facilities": {
+      "label": "Équipements & Services",
+      "title": "Tout le confort du luxe"
+    },
+    "rules": {
+      "label": "Règles de la maison",
+      "title": "Informations pratiques",
+      "list": [
+        "Arrivée entre 15h00 et 20h00 (arrivée tardive possible sur demande)",
+        "Départ avant 11h00",
+        "Non-fumeur à l'intérieur du riad",
+        "Les animaux de compagnie ne sont pas acceptés",
+        "Les fêtes bruyantes ne sont pas autorisées",
+        "Respect des voisins après 22h00",
+        "Caution de 500€ demandée à l'arrivée"
+      ]
+    },
+    "location": {
+      "label": "Localisation",
+      "title": "Au cœur de la Médina",
+      "address": "Derb Sidi Bouamar, Médina, Marrakech 40000, Maroc",
+      "description": "À 5 minutes à pied de la place Jemaa el-Fna, à 10 minutes des souks et à 15 minutes du Musée de Marrakech. L'adresse précise vous sera communiquée après confirmation de votre réservation.",
+      "mapTitle": "Localisation du Riad Dar Zitoun"
+    },
+    "availability": {
+      "label": "Disponibilités",
+      "title": "Calendrier des disponibilités",
+      "available": "Disponible",
+      "unavailable": "Indisponible",
+      "checkAvailability": "Vérifier les disponibilités"
+    },
+    "bookNow": {
+      "from": "À partir de",
+      "perNight": "/ nuit",
+      "cta": "Réserver",
+      "guests": "{count} voyageur(s)",
+      "selectDates": "Choisir les dates"
+    }
+  },
+  "booking": {
+    "title": "Réserver votre séjour",
+    "subtitle": "Riad Dar Zitoun · Marrakech",
+    "steps": {
+      "dates": "Dates",
+      "guests": "Voyageurs",
+      "info": "Informations",
+      "payment": "Paiement"
+    },
+    "dates": {
+      "title": "Sélectionnez vos dates",
+      "checkIn": "Arrivée",
+      "checkOut": "Départ",
+      "placeholder": "Choisir une date",
+      "nights": "{count} nuit(s)",
+      "minStay": "Séjour minimum : 2 nuits"
+    },
+    "guests": {
+      "title": "Nombre de voyageurs",
+      "label": "Voyageurs",
+      "max": "Maximum {max} personnes",
+      "adults": "Adultes",
+      "children": "Enfants"
+    },
+    "guestInfo": {
+      "title": "Vos informations",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "notes": "Notes / Demandes spéciales (optionnel)",
+      "notesPlaceholder": "Heure d'arrivée, allergies alimentaires, occasion spéciale..."
+    },
+    "price": {
+      "title": "Récapitulatif",
+      "nightly": "{rate}€ × {nights} nuit(s)",
+      "cleaning": "Frais de ménage",
+      "taxes": "Taxes (10%)",
+      "total": "Total",
+      "currency": "EUR"
+    },
+    "payment": {
+      "title": "Paiement sécurisé",
+      "subtitle": "Vos données sont protégées par Stripe",
+      "cardNumber": "Numéro de carte",
+      "submit": "Confirmer et payer {amount}€",
+      "processing": "Traitement en cours...",
+      "secure": "Paiement 100% sécurisé"
+    },
+    "errors": {
+      "required": "Ce champ est requis",
+      "email": "Adresse email invalide",
+      "phone": "Numéro de téléphone invalide",
+      "minStay": "Le séjour minimum est de 2 nuits",
+      "datesUnavailable": "Ces dates ne sont plus disponibles",
+      "paymentFailed": "Le paiement a échoué. Veuillez vérifier vos informations.",
+      "generic": "Une erreur est survenue. Veuillez réessayer."
+    },
+    "proceed": "Continuer",
+    "back": "Retour"
+  },
+  "confirmation": {
+    "title": "Réservation confirmée !",
+    "subtitle": "Merci pour votre confiance",
+    "description": "Un email de confirmation a été envoyé à {email}. Vous recevrez les détails d'arrivée dans les prochaines heures.",
+    "reference": "Référence de réservation",
+    "details": {
+      "guest": "Voyageur",
+      "checkin": "Arrivée",
+      "checkout": "Départ",
+      "guests": "Voyageurs",
+      "total": "Montant payé"
+    },
+    "backHome": "Retour à l'accueil",
+    "contact": "Nous contacter"
+  },
+  "contact": {
+    "title": "Nous contacter",
+    "subtitle": "Notre équipe est disponible 7j/7",
+    "form": {
+      "name": "Nom complet",
+      "email": "Email",
+      "subject": "Sujet",
+      "message": "Message",
+      "submit": "Envoyer",
+      "sending": "Envoi en cours...",
+      "success": "Message envoyé ! Nous vous répondrons dans les 24 heures.",
+      "error": "Erreur lors de l'envoi. Veuillez réessayer."
+    },
+    "info": {
+      "address": "Derb Sidi Bouamar, Médina\nMarrakech 40000, Maroc",
+      "phone": "+212 6 00 00 00 00",
+      "email": "contact@riadDarZitoun.com",
+      "hours": "Disponible 24h/24, 7j/7"
+    }
+  },
+  "footer": {
+    "tagline": "L'authenticité marocaine à l'état pur",
+    "links": {
+      "title": "Navigation",
+      "home": "Accueil",
+      "riad": "Le Riad",
+      "booking": "Réserver",
+      "contact": "Contact"
+    },
+    "legal": {
+      "title": "Légal",
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions générales"
+    },
+    "copyright": "© {year} Riad Dar Zitoun. Tous droits réservés.",
+    "poweredBy": "Paiements sécurisés par"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "confirm": "Confirmer"
+  }
+}

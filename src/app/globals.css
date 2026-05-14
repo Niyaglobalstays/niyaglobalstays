@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-playfair: "Playfair Display", Georgia, serif;
+    --font-geist-sans: "Inter", sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0d0d0d;
+    color: #f5f0e8;
+    font-family: var(--font-geist-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #c9a96e;
+    color: #0d0d0d;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #1a1a1a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #c9a96e;
+    border-radius: 3px;
+  }
+}
+
+@layer components {
+  .gold-divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: #c9a96e;
+  }
+
+  .gold-divider::before,
+  .gold-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #c9a96e);
+  }
+
+  .gold-divider::after {
+    background: linear-gradient(to left, transparent, #c9a96e);
+  }
+
+  .drop-cap::first-letter {
+    font-family: var(--font-playfair);
+    font-size: 4rem;
+    line-height: 0.75;
+    float: left;
+    margin-right: 12px;
+    margin-top: 8px;
+    color: #c9a96e;
+  }
+
+  .arabesque-bg {
+    background-image: url("/patterns/arabesque.svg");
+    background-repeat: repeat;
+    background-size: 120px 120px;
+    opacity: 0.04;
+  }
+}
+
+/* react-day-picker custom styles */
+.rdp {
+  --rdp-accent-color: #c9a96e !important;
+  --rdp-background-color: #222222 !important;
+  --rdp-accent-color-dark: #a8854a !important;
+  --rdp-background-color-dark: #1a1a1a !important;
+  --rdp-outline: 2px solid #c9a96e !important;
+  --rdp-outline-selected: 2px solid #c9a96e !important;
+  color: #f5f0e8;
+  margin: 0;
+}
+
+.rdp-day_selected,
+.rdp-day_selected:focus-visible,
+.rdp-day_selected:hover {
+  background-color: #c9a96e !important;
+  color: #0d0d0d !important;
+  font-weight: 700;
+}
+
+.rdp-day_range_middle {
+  background-color: rgba(201, 169, 110, 0.2) !important;
+  color: #f5f0e8 !important;
+  border-radius: 0 !important;
+}
+
+.rdp-day_range_start,
+.rdp-day_range_end {
+  background-color: #c9a96e !important;
+  color: #0d0d0d !important;
+}
+
+.rdp-day_disabled {
+  opacity: 0.3;
+  text-decoration: line-through;
+}
+
+.rdp-nav_button:hover {
+  background-color: #222 !important;
+  color: #c9a96e !important;
+}
+
+.rdp-caption_label {
+  color: #f5f0e8;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.rdp-head_cell {
+  color: #c9a96e;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* yet-another-react-lightbox custom styles */
+.yarl__root {
+  --yarl__color_backdrop: rgba(0, 0, 0, 0.95) !important;
+  --yarl__color_button: #c9a96e !important;
+  --yarl__color_button_active: #dfc08a !important;
+}

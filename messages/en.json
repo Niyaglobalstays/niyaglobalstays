@@ -1,0 +1,275 @@
+{
+  "nav": {
+    "home": "Home",
+    "riad": "The Riad",
+    "booking": "Book",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "locale": {
+    "fr": "FR",
+    "en": "EN",
+    "es": "ES"
+  },
+  "hero": {
+    "tagline": "A jewel in the heart of the Medina",
+    "subtitle": "Experience authentic Morocco in a timeless palace at the heart of Marrakech",
+    "cta": "Discover the Riad",
+    "book": "Book now"
+  },
+  "intro": {
+    "label": "Welcome",
+    "title": "Riad Dar Zitoun",
+    "description": "Nestled in the winding alleyways of the Marrakech medina, Riad Dar Zitoun is a haven of peace blending the elegance of Andalusian architecture with refined contemporary comfort. Every detail has been crafted to offer you a unique and unforgettable experience.",
+    "guests": "Guests",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "size": "sqm"
+  },
+  "amenities": {
+    "label": "Amenities",
+    "title": "Luxury in its purest form",
+    "pool": "Private pool",
+    "terrace": "Panoramic terrace",
+    "hammam": "Traditional hammam",
+    "wifi": "High-speed WiFi",
+    "breakfast": "Breakfast included",
+    "concierge": "Concierge service",
+    "kitchen": "Fully equipped kitchen",
+    "parking": "Airport transfers",
+    "ac": "Air conditioning",
+    "fireplace": "Fireplace",
+    "garden": "Interior garden",
+    "tv": "Smart TV"
+  },
+  "gallery": {
+    "label": "Gallery",
+    "title": "An exceptional setting",
+    "viewAll": "View all photos",
+    "close": "Close"
+  },
+  "riad": {
+    "label": "The Riad",
+    "title": "Riad Dar Zitoun",
+    "tagline": "A sanctuary in the heart of Marrakech",
+    "about": {
+      "label": "About",
+      "title": "The Essence of Morocco",
+      "description": "Riad Dar Zitoun embodies the soul of Marrakech. Built in the 18th century and meticulously restored, this traditional palace immerses you in the living history of the medina. Its multicoloured zellige walls, finely sculpted stucco arches and murmuring fountains create an enchanting atmosphere that only the medina can offer.\n\nThe riad boasts five sumptuous bedrooms, each decorated with artisan pieces selected from the region's finest craftsmen. The central courtyard, adorned with a lemon tree garden and a mosaic-tiled pool, is the beating heart of the home — a space of serenity where time seems to stand still.\n\nWith a capacity of twelve guests, Riad Dar Zitoun is ideally suited for family stays, getaways with friends, or private retreats. Our dedicated team is at your disposal 24/7 to make your stay absolutely perfect.",
+      "readMore": "Read more",
+      "readLess": "Read less"
+    },
+    "specs": {
+      "checkin": "Check-in 3:00 PM",
+      "checkout": "Check-out 11:00 AM",
+      "guests": "Max {count} guests",
+      "bedrooms": "{count} bedrooms",
+      "bathrooms": "{count} bathrooms",
+      "size": "{size} sqm"
+    },
+    "bedrooms": {
+      "label": "Bedrooms",
+      "title": "Your resting spaces",
+      "beds": "Bed(s)",
+      "ensuite": "En-suite bathroom",
+      "shared": "Shared bathroom",
+      "list": [
+        {
+          "name": "Sultan Suite",
+          "description": "The master bedroom with views over the inner courtyard. King-size bed, freestanding bathtub and private terrace.",
+          "beds": "1 King-size bed",
+          "ensuite": true,
+          "size": "45 sqm"
+        },
+        {
+          "name": "Majorelle Room",
+          "description": "Inspired by the famous garden, this room plays with deep blues and golden ochres.",
+          "beds": "1 Queen-size bed",
+          "ensuite": true,
+          "size": "32 sqm"
+        },
+        {
+          "name": "Sahara Room",
+          "description": "The sandy and earthy tones of the Sahara Room evoke the infinite dunes of the Moroccan desert.",
+          "beds": "2 single beds",
+          "ensuite": true,
+          "size": "28 sqm"
+        },
+        {
+          "name": "Atlas Room",
+          "description": "Overlooking the panoramic terrace, this room offers breathtaking views over the medina rooftops.",
+          "beds": "1 Queen-size bed",
+          "ensuite": true,
+          "size": "30 sqm"
+        },
+        {
+          "name": "Menara Room",
+          "description": "A cosy and bright room overlooking the interior garden, ideal for solo or couple stays.",
+          "beds": "1 double bed",
+          "ensuite": false,
+          "size": "22 sqm"
+        }
+      ]
+    },
+    "facilities": {
+      "label": "Facilities & Services",
+      "title": "All the comfort of luxury"
+    },
+    "rules": {
+      "label": "House rules",
+      "title": "Practical information",
+      "list": [
+        "Check-in between 3:00 PM and 8:00 PM (late arrival possible on request)",
+        "Check-out before 11:00 AM",
+        "Non-smoking inside the riad",
+        "Pets are not allowed",
+        "Loud parties are not permitted",
+        "Please respect neighbours after 10:00 PM",
+        "€500 security deposit required at check-in"
+      ]
+    },
+    "location": {
+      "label": "Location",
+      "title": "In the heart of the Medina",
+      "address": "Derb Sidi Bouamar, Medina, Marrakech 40000, Morocco",
+      "description": "A 5-minute walk from Jemaa el-Fna square, 10 minutes from the souks and 15 minutes from the Marrakech Museum. The precise address will be provided upon booking confirmation.",
+      "mapTitle": "Riad Dar Zitoun location"
+    },
+    "availability": {
+      "label": "Availability",
+      "title": "Availability calendar",
+      "available": "Available",
+      "unavailable": "Unavailable",
+      "checkAvailability": "Check availability"
+    },
+    "bookNow": {
+      "from": "From",
+      "perNight": "/ night",
+      "cta": "Book",
+      "guests": "{count} guest(s)",
+      "selectDates": "Select dates"
+    }
+  },
+  "booking": {
+    "title": "Book your stay",
+    "subtitle": "Riad Dar Zitoun · Marrakech",
+    "steps": {
+      "dates": "Dates",
+      "guests": "Guests",
+      "info": "Details",
+      "payment": "Payment"
+    },
+    "dates": {
+      "title": "Select your dates",
+      "checkIn": "Check-in",
+      "checkOut": "Check-out",
+      "placeholder": "Choose a date",
+      "nights": "{count} night(s)",
+      "minStay": "Minimum stay: 2 nights"
+    },
+    "guests": {
+      "title": "Number of guests",
+      "label": "Guests",
+      "max": "Maximum {max} people",
+      "adults": "Adults",
+      "children": "Children"
+    },
+    "guestInfo": {
+      "title": "Your details",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "phone": "Phone",
+      "notes": "Notes / Special requests (optional)",
+      "notesPlaceholder": "Arrival time, food allergies, special occasion..."
+    },
+    "price": {
+      "title": "Price summary",
+      "nightly": "€{rate} × {nights} night(s)",
+      "cleaning": "Cleaning fee",
+      "taxes": "Taxes (10%)",
+      "total": "Total",
+      "currency": "EUR"
+    },
+    "payment": {
+      "title": "Secure payment",
+      "subtitle": "Your data is protected by Stripe",
+      "cardNumber": "Card number",
+      "submit": "Confirm and pay €{amount}",
+      "processing": "Processing...",
+      "secure": "100% secure payment"
+    },
+    "errors": {
+      "required": "This field is required",
+      "email": "Invalid email address",
+      "phone": "Invalid phone number",
+      "minStay": "Minimum stay is 2 nights",
+      "datesUnavailable": "These dates are no longer available",
+      "paymentFailed": "Payment failed. Please check your details.",
+      "generic": "An error occurred. Please try again."
+    },
+    "proceed": "Continue",
+    "back": "Back"
+  },
+  "confirmation": {
+    "title": "Booking confirmed!",
+    "subtitle": "Thank you for your trust",
+    "description": "A confirmation email has been sent to {email}. You will receive arrival details within the next few hours.",
+    "reference": "Booking reference",
+    "details": {
+      "guest": "Guest",
+      "checkin": "Check-in",
+      "checkout": "Check-out",
+      "guests": "Guests",
+      "total": "Amount paid"
+    },
+    "backHome": "Back to home",
+    "contact": "Contact us"
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "Our team is available 7 days a week",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send",
+      "sending": "Sending...",
+      "success": "Message sent! We will reply within 24 hours.",
+      "error": "Error sending message. Please try again."
+    },
+    "info": {
+      "address": "Derb Sidi Bouamar, Medina\nMarrakech 40000, Morocco",
+      "phone": "+212 6 00 00 00 00",
+      "email": "contact@riadDarZitoun.com",
+      "hours": "Available 24/7"
+    }
+  },
+  "footer": {
+    "tagline": "Moroccan authenticity in its purest form",
+    "links": {
+      "title": "Navigation",
+      "home": "Home",
+      "riad": "The Riad",
+      "booking": "Book",
+      "contact": "Contact"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy policy",
+      "terms": "Terms & conditions"
+    },
+    "copyright": "© {year} Riad Dar Zitoun. All rights reserved.",
+    "poweredBy": "Secure payments by"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  }
+}
